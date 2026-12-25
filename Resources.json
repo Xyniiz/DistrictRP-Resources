@@ -1,0 +1,14 @@
+﻿{
+    "serverName": "District RP",
+    "manifestVersion": 1,
+    "resources": [
+        {
+            "name": "Southside Optimised",
+            "modId": 6399383,
+            "barcode": "spudgun1001.Southside.Level.Southside",
+            "type": "level",
+            "required": true,
+            "maxSizeMB": 500
+        }
+    ]
+}
