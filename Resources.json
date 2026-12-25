@@ -1,14 +1,22 @@
-﻿{
-    "serverName": "District RP",
-    "manifestVersion": 1,
-    "resources": [
-        {
-            "name": "Southside Optimised",
-            "modId": 6399383,
-            "barcode": "spudgun1001.Southside.Level.Southside",
-            "type": "level",
-            "required": true,
-            "maxSizeMB": 500
-        }
-    ]
+{
+  "serverName": "District RP",
+  "manifestVersion": 1,
+  "resources": [
+    {
+      "name": "Southside Optimised",
+      "modId": 6399383,
+      "barcode": "spudgun1001.Southside.Level.Southside",
+      "type": "level",
+      "required": true,
+      "maxSizeMB": 500
+    },
+    {
+      "name": "Toyota Corolla Pack",
+      "modId": 5709052,
+      "barcode": "BeefNuggets.ToyotaCorollaPack.Spawnable.ToyotaCorollaBlack",
+      "type": "spawnable",
+      "required": true,
+      "maxSizeMB": 150
+    }
+  ]
 }
